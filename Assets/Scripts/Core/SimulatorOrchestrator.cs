@@ -21,8 +21,6 @@ namespace PhishingVR.Core
         [SerializeField] private GameObject resultsPanel;
         [SerializeField] private TMPro.TextMeshProUGUI resultsText;
 
-        private int _scenariosCompleted = 0;
-
         void Start()
         {
             startPanel.SetActive(true);
